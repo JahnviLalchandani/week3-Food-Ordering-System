@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Restaurant - Menu</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="menu">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="mascot">&#128104;&#8205;&#127859;</div><h2>Your Restaurant Menu</h2><p>Your Slogan</p></div>
+  <div class="side-block"><h3>Quick Links</h3><ol><li><a href="index.html">Home</a></li><li><a href="menu.html">Your Orders</a></li><li><a href="#">Wallet</a></li><li><a href="#">Profile</a></li><li><a href="#">Logout</a></li></ol></div>
+  <div class="side-block" style="padding-top:20px"><h3>More About Us</h3><ol><li><a href="#">Our blog</a></li><li><a href="#">Upcoming Dishes</a></li><li><a href="#">Our Story</a></li><li><a href="#">Social Media Links</a></li></ol></div>
+</aside>
+<main class="main">
+  <div class="topbar">
+    <button class="burger-btn" id="burger" aria-label="Toggle menu">&#9776;</button>
+    <div class="search"><span style="color:#ccc;font-size:12px">&#128269;</span><input type="text" id="search" placeholder="Search Food Item"></div>
+    <button class="btn-red">Signup</button><button class="btn-red">Login</button>
+    <div class="avatar">&#128104;&#8205;&#127859;</div>
+  </div>
+  <div class="order-panel" id="orderPanel"></div><div class="thanks" id="thanks">Thank you for eating with us today!</div>
+  <div class="menu-head"><h3 style="margin-top:4px">Menu</h3><button class="order-btn" id="orderBtn">Place Order</button></div>
+  <div class="menu-grid" id="menu"><p class="msg">Loading menu...</p></div>
+</main>
+<script src="js/script.js"></script>
+</body></html>
